@@ -108,7 +108,8 @@ The app is normally available at `http://localhost:8501`.
 ## Project Links
 
 - **GitHub Repository:** https://github.com/satvik-ap/CropRecommendation
-- **Live Render Application:** https://croprecommendation-y8u7.onrender.com
+- **Streamlit Community Cloud Application:** https://crop-recommendations-test.streamlit.app/
+- **Render Application:** https://croprecommendation-y8u7.onrender.com
 
 ## Disclaimer
 
